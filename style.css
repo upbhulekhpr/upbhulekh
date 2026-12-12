@@ -1,0 +1,1893 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+/* Top Dark Navy Bar */
+.top-gov-bar {
+    background-color: #0b2e59;
+    color: #ffffff;
+    font-size: 12.5px;
+    padding: 6px 0;
+    font-weight: 600;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-links {
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 12.5px;
+}
+
+/* White Official Header */
+.up-main-header {
+    background-color: #ffffff;
+    padding: 12px 0;
+    border-bottom: 2px solid #e2e8f0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.emblem-seal {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 3px solid #1b5e20;
+    background: #f1f8e9;
+    color: #1b5e20;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1.1;
+}
+
+.emblem-seal small {
+    font-size: 10px;
+    color: #b71c1c;
+}
+
+.title-text .sub-tag {
+    font-size: 14px;
+    color: #334155;
+    font-weight: 600;
+    display: block;
+}
+
+.title-text h1 {
+    font-size: 22px;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+/* Header Dropdown Buttons */
+.nav-buttons-area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.btn-sewa {
+    background-color: #0277bd;
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-sewa:hover {
+    background-color: #01579b;
+}
+
+.btn-login {
+    background-color: #d32f2f;
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background-color: #b71c1c;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 270px;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 3px solid #0277bd;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 0 0 6px 6px;
+    z-index: 999;
+}
+
+.dropdown-right {
+    left: auto;
+    right: 0;
+    min-width: 210px;
+    border-top-color: #d32f2f;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 11px 14px;
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 13.5px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.dropdown-menu a:hover {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-weight: 600;
+}
+
+/* Page Switching */
+.page-section {
+    display: none;
+}
+
+.page-section.active {
+    display: block;
+}
+
+/* Hero Banner & Kisan Khet Illustration */
+.hero-banner {
+    background: linear-gradient(135deg, #0d47a1 0%, #1565c0 45%, #2e7d32 100%);
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    position: relative;
+    border-bottom: 4px solid #f59e0b;
+}
+
+.hero-banner.kisan-hero-enhanced {
+    position: relative;
+    overflow: hidden;
+    min-height: 310px;
+    background: linear-gradient(180deg, #1d4ed8 0%, #3b82f6 38%, #65a30d 72%, #15803d 100%);
+}
+
+.kisan-hero-svg-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-overlay {
+    width: 100%;
+    padding: 36px 20px;
+    background: rgba(8, 30, 66, 0.28);
+}
+
+.hero-banner.kisan-hero-enhanced .hero-overlay {
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(180deg, rgba(11, 46, 89, 0.42) 0%, rgba(11, 46, 89, 0.25) 55%, rgba(6, 65, 86, 0.55) 100%);
+    min-height: 310px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.hero-content p {
+    font-size: 15px;
+    opacity: 0.95;
+    margin-bottom: 20px;
+}
+
+.hero-cta-group {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.hero-btn-primary {
+    background-color: #ff6f00;
+    color: #fff;
+    border: none;
+    padding: 11px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-btn-primary:hover {
+    background-color: #e65100;
+}
+
+.hero-btn-secondary {
+    background-color: #ffffff;
+    color: #0b3d91;
+    border: none;
+    padding: 11px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-btn-secondary:hover {
+    background-color: #e3f2fd;
+}
+
+/* Home Main Wrapper */
+.home-wrapper {
+    max-width: 1200px;
+    margin: 22px auto 35px;
+    padding: 0 18px;
+}
+
+.about-portal-box {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 18px 22px;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: #334155;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    margin-bottom: 24px;
+}
+
+/* 6 Service Icon Cards */
+.six-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.service-icon-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 24px 14px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-icon-card.active-tint {
+    background-color: #e8f4f8;
+    border-color: #b2ebf2;
+}
+
+.service-icon-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    border-color: #0277bd;
+}
+
+.s-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.service-icon-card h4 {
+    font-size: 14.5px;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+/* Bottom Scrolling Portal Strip */
+.portal-marquee-wrapper {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 14px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.portal-marquee-track {
+    display: flex;
+    gap: 16px;
+    width: max-content;
+    animation: scrollPortals 28s linear infinite;
+}
+
+.portal-marquee-wrapper:hover .portal-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes scrollPortals {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.portal-mini-card {
+    min-width: 195px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.portal-mini-card:hover {
+    border-color: #0277bd;
+    background-color: #f8fafc;
+}
+
+.pm-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.red-label {
+    color: #d32f2f;
+}
+
+/* Inner Pages Container */
+.container {
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 15px;
+    min-height: 65vh;
+}
+
+#page-report .container {
+    min-height: 68vh;
+}
+
+.breadcrumb {
+    background: #e9ecef;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.breadcrumb .link {
+    color: #0b3d91;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* Page 2: 3-Column Selection */
+.selection-box {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.box-title {
+    color: #0b3d91;
+    margin-bottom: 15px;
+    font-size: 18px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.three-col-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.select-panel {
+    border: 1px solid #b0bec5;
+    border-radius: 4px;
+    height: 380px;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-header {
+    background: #0b3d91;
+    color: white;
+    padding: 10px 12px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.list-search-input {
+    width: 100%;
+    padding: 8px 10px;
+    border: none;
+    border-bottom: 1px solid #cbd5e1;
+    background: #f8fafc;
+    font-size: 13.5px;
+    outline: none;
+}
+
+.item-list {
+    list-style: none;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.item-list li {
+    padding: 10px 14px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    font-size: 14.5px;
+}
+
+.item-list li:hover {
+    background-color: #fff3e0;
+    color: #e65100;
+    font-weight: bold;
+}
+
+.item-list li.selected {
+    background-color: #ff6f00;
+    color: white;
+    font-weight: bold;
+}
+
+.item-list li.placeholder-text {
+    color: #888;
+    cursor: default;
+    font-style: italic;
+}
+
+/* Page 3: Search Box */
+.location-banner {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    padding: 12px 18px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #4e342e;
+}
+
+.search-container {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.search-tabs {
+    display: flex;
+    background: #e3f2fd;
+    border-bottom: 2px solid #0b3d91;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0b3d91;
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background: #0b3d91;
+    color: white;
+}
+
+.search-body {
+    padding: 25px;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    max-width: 550px;
+}
+
+.input-row input {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 2px solid #90caf9;
+    border-radius: 4px;
+}
+
+.search-submit-btn {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-submit-btn:hover {
+    background: #1b5e20;
+}
+
+.matches-box {
+    margin-top: 20px;
+}
+
+.match-item {
+    background: #f1f8e9;
+    border: 1px solid #81c784;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.view-nakal-btn {
+    background: #0b3d91;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Page 4: Official Khatauni Paper Format & Watermark */
+.action-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.back-btn, .print-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-btn { background: #546e7a; color: white; }
+.print-btn { background: #0b3d91; color: white; }
+
+.khatauni-paper {
+    background: white;
+    padding: 25px;
+    border: 2px solid #000;
+    overflow-x: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.khatauni-paper::before {
+    content: "प्रमाणित खतौनी";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-28deg);
+    font-size: 64px;
+    font-weight: 700;
+    color: rgba(27, 94, 32, 0.08);
+    letter-spacing: 6px;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+}
+
+.khatauni-paper > * {
+    position: relative;
+    z-index: 1;
+}
+
+.khatauni-top-title {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.khatauni-top-title h2 {
+    font-size: 20px;
+    text-decoration: underline;
+}
+
+.meta-table, .main-khatauni-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+    font-size: 13.5px;
+}
+
+.meta-table td {
+    border: 1px solid #000;
+    padding: 6px 10px;
+}
+
+.main-khatauni-table th, .main-khatauni-table td {
+    border: 1px solid #000;
+    padding: 8px;
+    vertical-align: top;
+    text-align: left;
+}
+
+.main-khatauni-table th {
+    background-color: #f0f0f0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.col-num-row th {
+    background-color: #e0e0e0;
+    font-size: 12px;
+    padding: 4px;
+}
+
+.aadesh-bottom-box {
+    margin-top: 15px;
+    padding: 12px;
+    background: #fafafa;
+    border: 1px solid #999;
+}
+
+.aadesh-bottom-box h4 {
+    margin-bottom: 6px;
+    color: #0b3d91;
+}
+
+/* Report Tables (Districts, Tehsils, Parganas, Land Types) */
+.report-banner-bar {
+    background: #0b3d91;
+    color: #ffffff;
+    padding: 12px 18px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 6px 6px 0 0;
+}
+
+.report-toolbar {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: none;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.report-back-btn {
+    background: #f1f5f9;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.report-back-btn:hover {
+    background: #e2e8f0;
+}
+
+.report-search {
+    padding: 7px 12px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 13.5px;
+    min-width: 240px;
+}
+
+.report-print-btn {
+    background: #0b3d91;
+    color: #ffffff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.report-table-wrap {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: none;
+    overflow-x: auto;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+}
+
+.report-table th, .report-table td {
+    border: 1px solid #cbd5e1;
+    padding: 9px 12px;
+}
+
+.report-table th {
+    background: #f1f5f9;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+/* ==========================================
+   VIP TOP BANNER, CENTER LOGIN & SAVED PASSWORDS
+   ========================================== */
+.vip-portal-top-banner {
+    width: 100%;
+    background: linear-gradient(135deg, #0b2e59 0%, #103c75 50%, #0b2e59 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 18px;
+    border-radius: 8px;
+    border-bottom: 4px solid #f59e0b;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 14px rgba(11, 46, 89, 0.18);
+    letter-spacing: 0.6px;
+}
+
+.vip-portal-top-banner h2 {
+    margin: 0;
+    font-size: 16.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #ffffff;
+    line-height: 1.45;
+}
+
+.vip-portal-top-banner span {
+    display: inline-block;
+    margin-top: 3px;
+    font-size: 12px;
+    color: #fde68a;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.portal-login-wrapper {
+    width: 100%;
+    min-height: 62vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 16px;
+    background: #eef2f6;
+    border-radius: 8px;
+}
+
+.portal-login-card {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #0b3d91;
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+    overflow: hidden;
+}
+
+.portal-login-top {
+    background: linear-gradient(135deg, #0b3d91 0%, #1565c0 100%);
+    color: #ffffff;
+    padding: 18px 22px;
+    text-align: center;
+}
+
+.portal-login-top h3 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.portal-login-top p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    opacity: 0.92;
+}
+
+.portal-login-body {
+    padding: 22px 24px;
+    background: #ffffff;
+}
+
+.saved-cred-bar {
+    background: #eff6ff;
+    border: 1px solid #93c5fd;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 14px;
+}
+
+.saved-cred-bar label {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #0b3d91;
+    margin-bottom: 6px;
+}
+
+.saved-cred-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.saved-cred-select {
+    flex: 1;
+    height: 38px;
+    padding: 6px 10px;
+    border: 1.5px solid #60a5fa;
+    border-radius: 5px;
+    font-size: 13.5px;
+    background: #ffffff;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.saved-cred-del-btn {
+    height: 38px;
+    padding: 0 11px;
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.saved-cred-del-btn:hover {
+    background: #fecaca;
+}
+
+.save-pass-checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.save-pass-checkbox-row input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.portal-field {
+    margin-bottom: 16px;
+}
+
+.portal-field label {
+    display: block;
+    font-weight: 600;
+    font-size: 13.5px;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+.portal-field input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #0f172a;
+    background: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.portal-field input:focus {
+    outline: none;
+    border-color: #0b3d91;
+    box-shadow: 0 0 0 3px rgba(11, 61, 145, 0.12);
+}
+
+.portal-captcha-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+    padding: 8px 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+}
+
+.portal-captcha-code {
+    background: #e8eef7;
+    border: 1.5px dashed #0b3d91;
+    color: #0b3d91;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 4px;
+    padding: 6px 16px;
+    border-radius: 4px;
+    user-select: none;
+}
+
+.portal-captcha-btn {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    padding: 7px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.portal-captcha-btn:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+.portal-login-btn {
+    width: 100%;
+    background: #1b5e20;
+    color: #ffffff;
+    border: none;
+    padding: 11px 16px;
+    font-size: 15.5px;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(27, 94, 32, 0.25);
+}
+
+.portal-login-btn:hover {
+    background: #144718;
+}
+
+.portal-error-msg {
+    margin-top: 12px;
+    color: #c62828;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ==========================================
+   TEHSIL DASHBOARD & STYLISH SIDEBAR PROFILE
+   ========================================== */
+.tehsil-dashboard-grid {
+    display: flex;
+    gap: 22px;
+    align-items: flex-start;
+    padding: 12px 0;
+}
+
+.tehsil-sidebar {
+    width: 310px;
+    flex-shrink: 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border: 1px solid #cbd5e1;
+    border-top: 5px solid #0b2e59;
+    border-radius: 10px;
+    padding: 22px 18px;
+    text-align: center;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.tehsil-photo-box {
+    width: 122px;
+    height: 122px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    border: 3.5px solid #0b3d91;
+    box-shadow: 0 4px 12px rgba(11, 61, 145, 0.16);
+    background: #eef3fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.tehsil-photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.tehsil-photo-placeholder {
+    font-size: 46px;
+    color: #0b3d91;
+    line-height: 1;
+}
+
+.tehsil-photo-upload-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12.5px;
+    color: #0b3d91;
+    cursor: pointer;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.tehsil-profile-meta-list {
+    margin-top: 10px;
+    margin-bottom: 16px;
+    text-align: left;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px 13px;
+    box-shadow: inset 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.tehsil-meta-row {
+    padding: 7px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: #0f172a;
+}
+
+.tehsil-meta-row:last-of-type {
+    border-bottom: none;
+    padding-bottom: 4px;
+}
+
+.tehsil-meta-label {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #0b3d91;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.tehsil-meta-value {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.tehsil-meta-badge-row {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: #7c2d12;
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 5px;
+    padding: 7px 8px;
+}
+
+.tehsil-logout-btn {
+    width: 100%;
+    background: #b71c1c;
+    color: #ffffff;
+    border: none;
+    padding: 9px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13.5px;
+}
+
+.tehsil-logout-btn:hover {
+    background: #8e0000;
+}
+
+.tehsil-main-panel {
+    flex: 1;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #0b3d91;
+    border-radius: 8px;
+    padding: 26px 28px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);
+}
+
+.tehsil-options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.tehsil-option-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #0b3d91;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.tehsil-option-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(11, 61, 145, 0.12);
+    background: #f0f6ff;
+}
+
+.tehsil-option-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.tehsil-option-sub {
+    font-size: 12px;
+    color: #475569;
+}
+
+/* ==========================================
+   STAY, TRANSFER, RELEASE & COURT ORDER FORMS
+   ========================================== */
+.stay-form-card {
+    max-width: 880px;
+    margin: 10px auto;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #0b3d91;
+    border-radius: 8px;
+    padding: 26px 28px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+
+.gov-module-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 16px;
+}
+
+.gov-module-badge {
+    background: #e8eef7;
+    color: #0b3d91;
+    border: 1px solid #93c5fd;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.stay-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 20px;
+    margin: 18px 0 20px;
+}
+
+.stay-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+}
+
+.stay-field label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.stay-field input,
+.stay-field select {
+    width: 100%;
+    height: 42px;
+    padding: 9px 13px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #0f172a;
+    background: #f8fafc;
+    transition: all 0.2s ease;
+}
+
+.stay-field input:focus,
+.stay-field select:focus {
+    outline: none;
+    background: #ffffff;
+    border-color: #0b3d91;
+    box-shadow: 0 0 0 3px rgba(11, 61, 145, 0.14);
+}
+
+.stay-field textarea,
+.court-large-textarea {
+    width: 100%;
+    min-height: 320px;
+    padding: 15px 16px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 7px;
+    font-size: 15px;
+    line-height: 1.75;
+    color: #0f172a;
+    background: #ffffff;
+    resize: vertical;
+    box-shadow: inset 0 1px 4px rgba(15, 23, 42, 0.05);
+}
+
+.stay-field textarea:focus,
+.court-large-textarea:focus {
+    outline: none;
+    border-color: #0b3d91;
+    box-shadow: 0 0 0 3px rgba(11, 61, 145, 0.14);
+}
+
+.stay-primary-btn {
+    background: #0b3d91;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.stay-primary-btn:hover {
+    background: #082b66;
+}
+
+.stay-danger-btn {
+    background: #b71c1c;
+    color: #ffffff;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 5px;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.stay-danger-btn:hover {
+    background: #8e0000;
+}
+
+.stay-action-footer {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px dashed #cbd5e1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.stay-order-banner {
+    background: #fff5f5;
+    border: 2px solid #c62828;
+    border-left: 6px solid #b71c1c;
+    border-radius: 8px;
+    padding: 22px;
+    margin-top: 14px;
+}
+
+.stay-order-banner h3 {
+    color: #b71c1c;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.stay-order-meta {
+    background: #ffffff;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    padding: 14px;
+    margin-top: 14px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #1e293b;
+}
+
+.gov-record-preview {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #1b5e20;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-top: 16px;
+    font-size: 13.5px;
+    line-height: 1.65;
+}
+
+.gov-success-slip {
+    background: #f0fdf4;
+    border: 2px solid #15803d;
+    border-left: 6px solid #166534;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 16px;
+    color: #14532d;
+}
+
+.gov-success-slip h4 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: #166534;
+}
+
+.gov-slip-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+    background: #ffffff;
+    border: 1px solid #bbf7d0;
+    border-radius: 6px;
+    padding: 14px;
+    margin-top: 12px;
+    font-size: 13.5px;
+    color: #0f172a;
+}
+
+/* Court Order & Official Certificate Notice */
+.court-tabs-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #cbd5e1;
+    padding-bottom: 12px;
+}
+
+.court-subtab-btn {
+    background: #f1f5f9;
+    color: #0f172a;
+    border: 1.5px solid #cbd5e1;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.court-subtab-btn.active {
+    background: #0b3d91;
+    color: #ffffff;
+    border-color: #0b3d91;
+    box-shadow: 0 3px 8px rgba(11, 61, 145, 0.22);
+}
+
+.word-counter-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+    color: #475569;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+
+.court-official-notice-box {
+    margin-top: 20px;
+    background: #fffbeb;
+    border: 2px solid #b45309;
+    border-top: 6px solid #7c2d12;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 6px 20px rgba(124, 45, 18, 0.1);
+}
+
+.court-legal-header {
+    text-align: center;
+    border-bottom: 2px solid #92400e;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+.court-legal-header h3 {
+    margin: 0;
+    color: #7c2d12;
+    font-size: 20px;
+    letter-spacing: 0.4px;
+}
+
+.court-legal-header p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #92400e;
+}
+
+.court-legal-declaration {
+    background: #fef3c7;
+    border-left: 5px solid #b45309;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #451a03;
+    line-height: 1.65;
+    margin-bottom: 16px;
+    border-radius: 4px;
+}
+
+.court-order-body-text {
+    background: #ffffff;
+    border: 1px solid #fde68a;
+    border-radius: 6px;
+    padding: 18px;
+    font-size: 14.5px;
+    line-height: 1.8;
+    color: #0f172a;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-height: 520px;
+    overflow-y: auto;
+}
+
+.gov-cert-sheet {
+    margin-top: 20px;
+    background: #ffffff;
+    border: 2px solid #0b2e59;
+    border-radius: 8px;
+    padding: 26px 24px;
+    box-shadow: 0 8px 24px rgba(11, 46, 89, 0.12);
+    position: relative;
+}
+
+.gov-cert-top {
+    text-align: center;
+    border-bottom: 2px double #0b2e59;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+}
+
+.gov-cert-top h3 {
+    margin: 0;
+    color: #0b2e59;
+    font-size: 20px;
+}
+
+.gov-cert-top p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #334155;
+    font-weight: 700;
+}
+
+.gov-cert-content {
+    font-size: 14.5px;
+    line-height: 1.8;
+    color: #0f172a;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    margin-bottom: 24px;
+}
+
+.gov-seal-sign-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 14px;
+    border-top: 1px dashed #cbd5e1;
+}
+
+.gov-round-stamp {
+    width: 132px;
+    height: 132px;
+    border: 3px double #1e3a8a;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #1e3a8a;
+    font-weight: 800;
+    font-size: 11px;
+    line-height: 1.3;
+    padding: 8px;
+    transform: rotate(-8deg);
+    background: rgba(239, 246, 255, 0.65);
+    box-shadow: inset 0 0 0 2px rgba(30, 58, 138, 0.25);
+    user-select: none;
+}
+
+.gov-round-stamp span.stamp-star {
+    font-size: 14px;
+    color: #b91c1c;
+    margin: 2px 0;
+}
+
+.gov-esign-box {
+    border: 1.5px solid #15803d;
+    background: #f0fdf4;
+    border-radius: 6px;
+    padding: 12px 16px;
+    min-width: 265px;
+    text-align: left;
+    color: #14532d;
+    font-size: 12.5px;
+    line-height: 1.55;
+}
+
+.gov-esign-title {
+    font-weight: 800;
+    color: #166534;
+    font-size: 13.5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.gov-officer-title {
+    margin-top: 8px;
+    padding-top: 6px;
+    border-top: 1px solid #bbf7d0;
+    font-weight: 800;
+    font-size: 13.5px;
+    color: #0b2e59;
+}
+
+/* ==========================================
+   REAL-TIME AUDIT LOG / ACTIVITY HISTORY
+   ========================================== */
+.audit-log-panel {
+    margin-top: 22px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #0b2e59;
+    border-radius: 8px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.audit-log-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.audit-log-header h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #0b3d91;
+}
+
+.audit-clear-btn {
+    background: #f1f5f9;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    padding: 5px 11px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.audit-clear-btn:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.audit-table-wrap {
+    overflow-x: auto;
+}
+
+.audit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.audit-table th,
+.audit-table td {
+    border: 1px solid #e2e8f0;
+    padding: 9px 11px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.audit-table th {
+    background: #f8fafc;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+.audit-badge {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+}
+
+.audit-badge-stay {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+.audit-badge-transfer {
+    background: #dbeafe;
+    color: #1e40af;
+    border: 1px solid #93c5fd;
+}
+
+.audit-badge-release {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.audit-badge-other {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+}
+
+/* Dark Teal Official Footer */
+.up-footer {
+    background-color: #064156;
+    color: #e2e8f0;
+    margin-top: 40px;
+}
+
+.footer-top {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 9px;
+    font-size: 13.5px;
+    cursor: pointer;
+}
+
+.footer-col ul li:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+.footer-col h4 {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.footer-col p {
+    font-size: 13.5px;
+    margin-bottom: 7px;
+    color: #cbd5e1;
+}
+
+.footer-bottom {
+    background-color: #042b3a;
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 12.5px;
+    color: #cbd5e1;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nic-badge {
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+}
+
+/* Mobile & Tablet Responsive Layout */
+@media (max-width: 768px) {
+    .top-gov-bar .header-container,
+    .up-main-header .header-container {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .logo-box {
+        justify-content: center;
+    }
+
+    .title-text h1 {
+        font-size: 18px;
+    }
+
+    .nav-buttons-area {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .dropdown-menu {
+        left: 50%;
+        transform: translateX(-50%);
+        min-width: 240px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 13.5px;
+    }
+
+    .six-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .service-icon-card {
+        padding: 16px 10px;
+    }
+
+    .select-panel {
+        height: 260px;
+    }
+
+    .search-tabs {
+        flex-direction: column;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .search-submit-btn {
+        width: 100%;
+    }
+
+    .report-search {
+        width: 100%;
+    }
+
+    .khatauni-paper {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .tehsil-dashboard-grid {
+        flex-direction: column;
+    }
+
+    .tehsil-sidebar {
+        width: 100%;
+    }
+
+    .stay-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stay-form-card,
+    .tehsil-main-panel {
+        padding: 18px 16px;
+    }
+
+    .vip-portal-top-banner h2 {
+        font-size: 13.5px;
+    }
+}
+
+@media print {
+    .no-print,
+    .court-tabs-bar,
+    .court-no-print {
+        display: none !important;
+    }
+    .khatauni-paper {
+        border: none;
+        padding: 0;
+    }
+    .khatauni-paper::before {
+        color: rgba(27, 94, 32, 0.12);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>भूलेख - खतौनी | राजस्व परिषद, उत्तर प्रदेश</title>
+    <meta name="description" content="जनपद, तहसील एवं ग्राम के अनुसार खतौनी उद्धरण और भूमि अभिलेख अभ्यास पोर्टल — मोबाइल और लैपटॉप दोनों पर उपलब्ध।">
+    <meta property="og:title" content="भूलेख - खतौनी | राजस्व परिषद, उत्तर प्रदेश">
+    <meta property="og:description" content="जनपद, तहसील एवं ग्राम के अनुसार खतौनी उद्धरण और भूमि अभिलेख अभ्यास पोर्टल — मोबाइल और लैपटॉप दोनों पर उपलब्ध।">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ffffff' stroke='%231b5e20' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23e8f5e9' stroke='%23f59e0b' stroke-width='2'/%3E%3Cpath d='M16 40 Q32 28 48 40 L48 46 Q32 36 16 46 Z' fill='%232e7d32'/%3E%3Cpath d='M32 14 L32 34 M22 20 L42 20 M20 20 L17 28 L23 28 Z M44 20 L41 28 L47 28 Z' stroke='%230b3d91' stroke-width='2.2' fill='none'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Strip: Government of Uttar Pradesh -->
+    <div class="top-gov-bar no-print">
+        <div class="header-container">
+            <span>उत्तर प्रदेश सरकार &nbsp;|&nbsp; GOVERNMENT OF UTTAR PRADESH</span>
+            <span class="top-links" onclick="goHome()">मुख्य पृष्ठ (Home)</span>
+        </div>
+    </div>
+
+    <!-- Main White Header with Bhulekh Sewayein Dropdown -->
+    <header class="up-main-header no-print">
+        <div class="header-container">
+            <div class="logo-box" onclick="goHome()" style="cursor:pointer;">
+                <div class="emblem-svg-box" title="भू-अभिलेख एवं खतौनी अभ्यास पोर्टल">
+                 <svg viewBox="0 0 120 120" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+                     <circle cx="60" cy="60" r="56" fill="#ffffff" stroke="#1b5e20" stroke-width="4.5"/>
+                     <circle cx="60" cy="60" r="41" fill="#f1f8e9" stroke="#f59e0b" stroke-width="2"/>
+                     <defs>
+                         <path id="topArc" d="M 16,60 A 44,44 0 1,1 104,60"/>
+                         <path id="bottomArc" d="M 102,64 A 42,42 0 0,1 18,64"/>
+                     </defs>
+                     <text fill="#0f172a" font-size="11.5" font-weight="bold" letter-spacing="1">
+                         <textPath href="#topArc" startOffset="50%" text-anchor="middle">भू-अभिलेख पोर्टल</textPath>
+                     </text>
+                     <text fill="#1b5e20" font-size="9.5" font-weight="bold">
+                         <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">डिजिटल खतौनी प्रणाली</textPath>
+                     </text>
+                     <line x1="60" y1="30" x2="60" y2="66" stroke="#0b3d91" stroke-width="3"/>
+                     <line x1="40" y1="38" x2="80" y2="38" stroke="#0b3d91" stroke-width="2.5"/>
+                     <polygon points="40,38 34,50 46,50" fill="none" stroke="#0b3d91" stroke-width="2"/>
+                     <polygon points="80,38 74,50 86,50" fill="none" stroke="#0b3d91" stroke-width="2"/>
+                     <path d="M26 74 Q60 58 94 74 Q78 92 60 94 Q42 92 26 74 Z" fill="#2e7d32"/>
+                     <path d="M35 76 Q60 66 85 76" stroke="#ffeb3b" stroke-width="2" fill="none"/>
+                 </svg>
+             </div>
+                <div class="title-text">
+                    <span class="sub-tag">भूलेख - खतौनी</span>
+                    <h1>राजस्व परिषद, उत्तर प्रदेश</h1>
+                </div>
+            </div>
+
+            <div class="nav-buttons-area">
+                <!-- Bhulekh Sewayein Dropdown -->
+                <div class="dropdown">
+                    <button class="btn-sewa">भूलेख सेवाएं &#9662;</button>
+                    <div class="dropdown-menu">
+                        <a href="javascript:void(0)" onclick="openLocationPage('रियल टाइम खतौनी की नकल देखें')">📄 रियल टाइम खतौनी की नकल देखें</a>
+                        <a href="javascript:void(0)" onclick="openLocationPage('खतौनी (अधिकार अभिलेख) की नकल देखें')">📑 खतौनी (अधिकार अभिलेख) की नकल देखें</a>
+                        <a href="javascript:void(0)" onclick="openLocationPage('भूलेख नक्शा (Bhu-Naksha)')">🗺️ भूलेख नक्शा देखें</a>
+                        <a href="javascript:void(0)" onclick="openLocationPage('राजस्व ग्राम खतौनी का कोड जानें')">⚖️ राजस्व ग्राम खतौनी का कोड जानें</a>
+                    </div>
+                </div>
+
+                <!-- Login Dropdown -->
+                <div class="dropdown">
+                    <button class="btn-login">Login &#9662;</button>
+                    <div class="dropdown-menu dropdown-right">
+                        <a href="javascript:void(0)" onclick="openReportPage('govt_login')">सरकारी भूमि यूजर लॉगिन</a>
+                        <a href="javascript:void(0)" onclick="openReportPage('govt_login')">राजस्व अधिकारी लॉगिन</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE 1: REAL UP BHULEKH STYLE HOME PAGE -->
+    <main id="page-home" class="page-section active">
+        
+        <!-- Hero Agriculture Banner -->
+        <section class="hero-banner">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h2>डिजिटल भू-अभिलेख पोर्टल — उत्तर प्रदेश</h2>
+                    <p>पारदर्शी, सरल एवं त्वरित खतौनी (अधिकार अभिलेख) एवं भूमि विवरण प्रणाली</p>
+                    <div class="hero-cta-group">
+                        <button class="hero-btn-primary" onclick="openLocationPage('रियल टाइम खतौनी की नकल देखें')">
+                            रियल टाइम खतौनी की नकल देखें &raquo;
+                        </button>
+                        <button class="hero-btn-secondary" onclick="openLocationPage('खतौनी (अधिकार अभिलेख) की नकल देखें')">
+                            खतौनी (अधिकार अभिलेख) की नकल देखें
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="home-wrapper">
+            <!-- About Portal Box -->
+            <div class="about-portal-box">
+                <p>
+                    भूलेख पोर्टल राजस्व परिषद उत्तर प्रदेश द्वारा शुरू किया गया एक पोर्टल है, जहाँ राज्य के नागरिक भूमि संबंधित सभी जानकारी प्राप्त कर सकते हैं। इस पोर्टल पर उत्तर प्रदेश राज्य के अंतर्गत आने वाली सभी भूमि का डाटा उपलब्ध कराया गया है। इस पोर्टल के माध्यम से उत्तर प्रदेश नागरिक अपनी जमीन से जुड़े रिकॉर्ड्स जैसे प्रस्थिति (भूखंड/गाटा के वाद ग्रस्त / विक्रय / भू-नक्शा / नामांतरण बही) हेतु गाटा (यूनीक कोड) क्लिक करके आसानी से ऑनलाइन देख सकते हैं।
+                </p>
+            </div>
+
+            <!-- 6 Main Service Icon Cards (Real Report Pages) -->
+            <div class="six-cards-grid">
+                <div class="service-icon-card active-tint" onclick="openReportPage('districts')">
+                    <div class="s-icon" style="color:#d32f2f;">📍</div>
+                    <h4>जिला</h4>
+                </div>
+
+                <div class="service-icon-card" onclick="openReportPage('tehsils')">
+                    <div class="s-icon" style="color:#1565c0;">🏢</div>
+                    <h4>तहसील</h4>
+                </div>
+
+                <div class="service-icon-card" onclick="openReportPage('parganas')">
+                    <div class="s-icon" style="color:#2e7d32;">🗺️</div>
+                    <h4>परगना</h4>
+                </div>
+
+                <div class="service-icon-card" onclick="openReportPage('land_types')">
+                    <div class="s-icon" style="color:#455a64;">📄</div>
+                    <h4>भूमि प्रकार की सूची</h4>
+                </div>
+
+                <div class="service-icon-card" onclick="openReportPage('govt_login')">
+                    <div class="s-icon" style="color:#00838f;">🔍</div>
+                    <h4>सरकारी भूमि खोजें</h4>
+                </div>
+
+                <div class="service-icon-card" onclick="openReportPage('cyber_guidelines')">
+                    <div class="s-icon" style="color:#0277bd;">🛡️</div>
+                    <h4>उत्तर प्रदेश साइबर सिक्योरिटी गाइडलाइन्स</h4>
+                </div>
+            </div>
+
+            <!-- Scrolling Bottom Portal Strip with Official External Links -->
+            <div class="portal-marquee-wrapper">
+                <div class="portal-marquee-track">
+                    <!-- Set 1 -->
+                    <a href="https://edistrict.up.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#ffebee; color:#c62828;">e</span>
+                        <span>ई - डिस्ट्रिक्ट</span>
+                    </a>
+                    <a href="https://gem.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e8f5e9; color:#2e7d32;">GeM</span>
+                        <span>जेम (e Portal)</span>
+                    </a>
+                    <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e3f2fd; color:#1565c0;">🗳️</span>
+                        <span>राष्ट्रीय मतदाता सेवा पोर्टल</span>
+                    </a>
+                    <a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#fff3e0; color:#ef6c00;">🇮🇳</span>
+                        <span>भारत सरकार</span>
+                    </a>
+                    <a href="https://bor.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#eceff1; color:#263238;">🏛️</span>
+                        <span>राजस्व विभाग उत्तर प्रदेश</span>
+                    </a>
+                    <a href="https://jansunwai.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#fce4ec; color:#ad1457;">⌨️</span>
+                        <span class="red-label">शिकायत पंजीकरण</span>
+                    </a>
+                    <a href="https://jansunwai.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#fff8e1; color:#f57f17;">📂</span>
+                        <span class="red-label">शिकायत की स्थिति जानें</span>
+                    </a>
+                    <a href="https://igrsup.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e0f2f1; color:#00695c;">🖥️</span>
+                        <span class="red-label">स्टाम्प एवं रजिस्ट्री</span>
+                    </a>
+                    <a href="https://vaad.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#ede7f6; color:#4527a0;">⚖️</span>
+                        <span class="red-label">राजस्व वाद</span>
+                    </a>
+                    <a href="https://dilrmp.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e8eaf6; color:#283593;">🌐</span>
+                        <span class="red-label">डीआईएलआरएमपी</span>
+                    </a>
+
+                    <!-- Set 2 (Seamless Loop) -->
+                    <a href="https://edistrict.up.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#ffebee; color:#c62828;">e</span>
+                        <span>ई - डिस्ट्रिक्ट</span>
+                    </a>
+                    <a href="https://gem.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e8f5e9; color:#2e7d32;">GeM</span>
+                        <span>जेम (e Portal)</span>
+                    </a>
+                    <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e3f2fd; color:#1565c0;">🗳️</span>
+                        <span>राष्ट्रीय मतदाता सेवा पोर्टल</span>
+                    </a>
+                    <a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#fff3e0; color:#ef6c00;">🇮🇳</span>
+                        <span>भारत सरकार</span>
+                    </a>
+                    <a href="https://bor.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#eceff1; color:#263238;">🏛️</span>
+                        <span>राजस्व विभाग उत्तर प्रदेश</span>
+                    </a>
+                    <a href="https://jansunwai.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#fce4ec; color:#ad1457;">⌨️</span>
+                        <span class="red-label">शिकायत पंजीकरण</span>
+                    </a>
+                    <a href="https://jansunwai.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#fff8e1; color:#f57f17;">📂</span>
+                        <span class="red-label">शिकायत की स्थिति जानें</span>
+                    </a>
+                    <a href="https://igrsup.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e0f2f1; color:#00695c;">🖥️</span>
+                        <span class="red-label">स्टाम्प एवं रजिस्ट्री</span>
+                    </a>
+                    <a href="https://vaad.up.nic.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#ede7f6; color:#4527a0;">⚖️</span>
+                        <span class="red-label">राजस्व वाद</span>
+                    </a>
+                    <a href="https://dilrmp.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-mini-card">
+                        <span class="pm-icon" style="background:#e8eaf6; color:#283593;">🌐</span>
+                        <span class="red-label">डीआईएलआरएमपी</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- NEW SECTION: REPORT PAGES (DISTRICT, TEHSIL, PARGANA, LAND TYPES, GOVT LOGIN) -->
+    <main id="page-report" class="page-section">
+        <div class="container" id="report-container"></div>
+    </main>
+
+    <!-- PAGE 2: JILA, TEHSIL, GRAM SELECTION (UNCHANGED) -->
+    <main id="page-location" class="page-section">
+        <div class="container">
+            <div class="breadcrumb">
+                <span onclick="goHome()" class="link">मुख्य पृष्ठ</span> &raquo; <span id="selected-service-title">खतौनी की नकल</span>
+            </div>
+
+            <div class="selection-box">
+                <h2 class="box-title">जनपद, तहसील एवं ग्राम का चयन करें</h2>
+                
+                <div class="three-col-grid">
+                    <div class="select-panel">
+                        <div class="panel-header">1. जनपद चुनें (District)</div>
+                        <input type="text" id="filter-jila" class="list-search-input" placeholder="🔍 जनपद खोजें..." onkeyup="filterList('filter-jila', 'list-jila')">
+                        <ul id="list-jila" class="item-list"></ul>
+                    </div>
+
+                    <div class="select-panel">
+                        <div class="panel-header">2. तहसील चुनें (Tehsil)</div>
+                        <input type="text" id="filter-tehsil" class="list-search-input" placeholder="🔍 तहसील खोजें..." onkeyup="filterList('filter-tehsil', 'list-tehsil')">
+                        <ul id="list-tehsil" class="item-list">
+                            <li class="placeholder-text">पहले जनपद चुनें...</li>
+                        </ul>
+                    </div>
+
+                    <div class="select-panel">
+                        <div class="panel-header">3. ग्राम चुनें (Village)</div>
+                        <input type="text" id="filter-gram" class="list-search-input" placeholder="🔍 ग्राम या कोड खोजें..." onkeyup="filterList('filter-gram', 'list-gram')">
+                        <ul id="list-gram" class="item-list">
+                            <li class="placeholder-text">पहले तहसील चुनें...</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PAGE 3: KHATA / GATA / NAME SEARCH (UNCHANGED) -->
+    <main id="page-search" class="page-section">
+        <div class="container">
+            <div class="breadcrumb">
+                <span onclick="goHome()" class="link">मुख्य पृष्ठ</span> &raquo; 
+                <span onclick="backToLocation()" class="link">ग्राम चयन</span> &raquo; 
+                <span>खाता/गाटा खोजें</span>
+            </div>
+
+            <div class="location-banner" id="location-summary"></div>
+
+            <div class="search-container">
+                <div class="search-tabs">
+                    <button class="tab-btn active" onclick="switchTab('khata', this)">खाता संख्या द्वारा</button>
+                    <button class="tab-btn" onclick="switchTab('gata', this)">खसरा/गाटा संख्या द्वारा</button>
+                    <button class="tab-btn" onclick="switchTab('name', this)">खातेदार के नाम द्वारा</button>
+                </div>
+
+                <div class="search-body">
+                    <div id="tab-khata" class="tab-content active">
+                        <label>खाता संख्या दर्ज करें:</label>
+                        <div class="input-row">
+                            <input type="text" id="input-khata" placeholder="खाता संख्या लिखें (जैसे 789)">
+                            <button class="search-submit-btn" onclick="searchByKhata()">उद्धरण देखें</button>
+                        </div>
+                    </div>
+
+                    <div id="tab-gata" class="tab-content">
+                        <label>खसरा/गाटा संख्या दर्ज करें:</label>
+                        <div class="input-row">
+                            <input type="text" id="input-gata" placeholder="गाटा संख्या लिखें (जैसे 452)">
+                            <button class="search-submit-btn" onclick="searchByGata()">खोजें</button>
+                        </div>
+                    </div>
+
+                    <div id="tab-name" class="tab-content">
+                        <label>खातेदार के नाम के शुरुआती अक्षर लिखें:</label>
+                        <div class="input-row">
+                            <input type="text" id="input-name" placeholder="नाम लिखें (जैसे राम)">
+                            <button class="search-submit-btn" onclick="searchByName()">खोजें</button>
+                        </div>
+                    </div>
+
+                    <div id="search-matches" class="matches-box"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PAGE 4: ASLI KHATAUNI NAKAL SHEET (UNCHANGED) -->
+    <main id="page-result" class="page-section">
+        <div class="container">
+            <div class="no-print action-bar">
+                <button onclick="backToSearch()" class="back-btn">&laquo; वापस खोज पर जाएं</button>
+                <button onclick="window.print()" class="print-btn">🖨️ खतौनी प्रिंट करें</button>
+            </div>
+
+            <div class="khatauni-paper" id="khatauni-output"></div>
+        </div>
+    </main>
+
+    <!-- Dark Teal Official Footer -->
+    <footer class="up-footer no-print">
+        <div class="footer-top">
+            <div class="footer-col">
+                <ul>
+                    <li>&copy; प्रतिलिपि की पॉलिसी</li>
+                    <li>🔗 हाइपरलिंक पॉलिसी</li>
+                    <li>🛡️ प्राइवेसी पॉलिसी</li>
+                    <li>📄 नियम एवं शर्तें</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>वेब प्रबंधक</h4>
+                <p>🏢 कम्प्यूटर सेल</p>
+                <p>📍 राजस्व परिषद्, लखनऊ</p>
+                <p>🌐 उत्तर प्रदेश</p>
+                <p>📞 0522-2217144</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="nic-badge">NIC &nbsp;|&nbsp; NATIONAL INFORMATICS CENTRE</div>
+            <p>&copy; इस वेबसाइट की सूचनाओं का स्वामित्व, अद्यतन एवं रखरखाव राजस्व परिषद, उत्तर प्रदेश द्वारा किया जाता है।</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
